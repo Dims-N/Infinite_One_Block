@@ -1,0 +1,10 @@
+{
+  "pack": {
+    "description": "Infinite One Block (26.2) - Random Walkable Line, 5 Nether Biomes & Portal Breaker",
+    "min_format": [
+      107,
+      1
+    ],
+    "max_format": 107.1
+  }
+}

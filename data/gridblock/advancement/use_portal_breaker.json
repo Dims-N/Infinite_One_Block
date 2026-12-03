@@ -1,0 +1,20 @@
+{
+  "criteria": {
+    "use": {
+      "trigger": "minecraft:using_item",
+      "conditions": {
+        "item": {
+          "items": "minecraft:diamond_pickaxe",
+          "predicates": {
+            "minecraft:custom_data": {
+              "gridblock_portal_breaker": true
+            }
+          }
+        }
+      }
+    }
+  },
+  "rewards": {
+    "function": "gridblock:ultimate_pickaxe/use"
+  }
+}
