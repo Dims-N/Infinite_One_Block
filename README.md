@@ -1,5 +1,8 @@
 <div align="center">
 
+[![English](https://img.shields.io/badge/🌐%20English-Active-2EA44F?style=for-the-badge)](README.md)
+[![Bahasa Indonesia](https://img.shields.io/badge/🇮🇩%20Bahasa%20Indonesia-Ubah%20ke%20ID-555555?style=for-the-badge)](README.id.md)
+
 # 🧱 Infinite One Block
 
 **Minecraft Java Edition Datapack — Endless Random One-Block Void Survival**
@@ -9,107 +12,107 @@
 [![Type](https://img.shields.io/badge/Type-Datapack-orange?style=for-the-badge)](#)
 [![The End](https://img.shields.io/badge/The%20End-Vanilla-purple?style=for-the-badge)](#)
 
-*Bertahan hidup di dunia void dengan satu jalur blok tak terbatas yang terpisah 2 blok udara—terinspirasi dari seri **Infinite One Blocks** oleh Wisp & Henwy.*
+*Survive in an endless void world on a single infinite line of random blocks spaced 2 air blocks apart—inspired by the **Infinite One Blocks** series by Wisp & Henwy.*
 
-[📸 Galeri Gameplay](#-galeri-gameplay) • [✨ Fitur Utama](#-fitur-utama) • [🔥 Zona Nether](#-peta-5-zona-biome-nether) • [⛏️ Portal Breaker](#-cara-mendapatkan--menggunakan-portal-breaker) • [📥 Instalasi](#-cara-instalasi)
+[📸 Gameplay Gallery](#-gameplay-gallery) • [✨ Features](#-key-features) • [🔥 Nether Zones](#-5-nether-biome-zones-map) • [⛏️ Portal Breaker](#-how-to-get--use-the-portal-breaker) • [📥 Installation](#-installation)
 
 <br>
 
-<img src="assets/overworld-line.png" alt="Jalur Infinite One Block di Overworld" width="90%" />
+<img src="assets/overworld-line.png" alt="Infinite One Block Overworld Line" width="90%" />
 <br />
-<sub><i>Dimulai dari Grass Block (<code>8, 0, 8</code>), 700 jenis blok solid acak membentang lurus tanpa batas dengan jarak 2 blok udara.</i></sub>
+<sub><i>Starting from a single Grass Block (<code>8, 0, 8</code>), 700 solid random block types stretch infinitely straight ahead with 2-block air gaps.</i></sub>
 
 </div>
 
 ---
 
-## 📸 Galeri Gameplay
+## 📸 Gameplay Gallery
 
 <table>
   <tr>
     <td align="center" width="50%">
-      <img src="assets/milestone-overworld.png" alt="Milestone Jarak 300 Blok di Overworld" width="100%" />
+      <img src="assets/milestone-overworld.png" alt="Overworld 300 Blocks Distance Milestone" width="100%" />
       <br />
-      <b>🏆 Milestone Jarak Overworld</b>
+      <b>🏆 Overworld Distance Milestones</b>
       <br />
-      <sub>Notifikasi <i>Actionbar</i> otomatis setiap kelipatan 100 blok saat menjelajahi jalur tak terbatas.</sub>
+      <sub>Automatic <i>Actionbar</i> notifications every 100 blocks as you venture further down the endless line.</sub>
     </td>
     <td align="center" width="50%">
-      <img src="assets/nether-soul-sand-valley.jpg" alt="Transisi Zona Nether 3/5 Soul Sand Valley" width="100%" />
+      <img src="assets/nether-soul-sand-valley.jpg" alt="Nether Zone 3/5 Soul Sand Valley Transition" width="100%" />
       <br />
-      <b>🔥 5 Zona Biome Nether Dinamis</b>
+      <b>🔥 5 Dynamic Nether Biome Zones</b>
       <br />
-      <sub>Judul &amp; subjudul otomatis saat memasuki zona biome baru lengkap dengan biome asli dan palet blok bertema Nether.</sub>
+      <sub>Automatic title &amp; subtitle announcements when entering a new biome zone, complete with real biomes and themed solid block palettes.</sub>
     </td>
   </tr>
 </table>
 
 ---
 
-## ✨ Fitur Utama
+## ✨ Key Features
 
-- **🌌 Jalur One-Block Tak Terbatas (Jarak 2 Blok Kosong)**
-  - Di **Overworld** dan **Nether**, jalur lurus membentang ke arah `+Z` (mulai dari `X = 8, Y = 0, Z = 8`) dengan jarak **2 blok udara** antar blok (`Z = 8, 11, 14, ...`).
-  - Setiap blok yang dihancurkan dalam jangkauan akan langsung beregenerasi dengan jenis blok yang konsisten (deterministik berdasarkan seed world).
-- **🎲 700 Blok Acak & 100% Bisa Diinjak (Overworld)**
-  - Spawn awal di atas **Grass Block** (`8, 0, 8`).
-  - Palet Overworld telah disaring ketat: **bebas dari blok Nether** dan **bebas dari blok non-solid** (seperti bunga, banner, torch, sign, button, sapling, vines, rail, dll.) sehingga setiap lompatan terasa adil dan solid.
-- **🔥 5 Zona Biome Nether + Akhir Jalur Epik**
-  - Biome asli diterapkan secara dinamis di area luas (`64×28×64` blok di sekitar pemain), sehingga platform mob farm di samping jalur tetap berada di biome asli (Piglin, Hoglin, Enderman, Skeleton, dll. bisa spawn secara alami!).
-  - Di ujung jalur Nether tersedia **Netherite Block** dan **Blaze Spawner** untuk menyelesaikan progresi survival.
-- **🟣 Nether Portal Otomatis di Sebelah Spawn Nether**
-  - Di mana pun kamu membangun Nether Portal di Overworld, kamu akan selalu tiba di **Nether Portal tetap** yang menempel rapi tepat di sebelah **Netherrack pertama (`8, 0, 8`)**—tidak ada lagi portal melayang nyasar di tengah void!
+- **🌌 Endless One-Block Line (2-Block Air Gaps)**
+  - In both the **Overworld** and **Nether**, a straight line extends along `+Z` (starting at `X = 8, Y = 0, Z = 8`) with **2 air blocks** between each block (`Z = 8, 11, 14, ...`).
+  - Any block broken within range immediately regenerates with the exact same block type (deterministic based on world seed).
+- **🎲 700 Random & 100% Walkable Blocks (Overworld)**
+  - Initial spawn right on top of a **Grass Block** (`8, 0, 8`).
+  - Strictly curated Overworld palette: **no Nether blocks** and **no non-solid blocks** (such as flowers, banners, torches, signs, buttons, saplings, vines, rails, etc.), keeping every jump fair and solid.
+- **🔥 5 Nether Biome Zones + Epic Finale**
+  - Real biomes are dynamically applied across a wide `64×28×64` area around the player, allowing side mob-farm platforms to spawn native mobs naturally (Piglins, Hoglins, Endermen, Skeletons, etc.!).
+  - Reach the end of the Nether line to find a **Netherite Block** and a **Blaze Spawner** to complete your survival progression.
+- **🟣 Automatic Fixed Nether Portal Next to Spawn**
+  - No matter where you build your Nether Portal in the Overworld, you will always arrive at a **fixed Nether Portal** neatly attached right beside the **first Netherrack (`8, 0, 8`)**—no more random floating portals in the middle of the void!
 - **⛏️ Portal Breaker (Ultimate Diamond Pickaxe)**
-  - Hancurkan **Enchanting Table** yang muncul di jalur untuk mendapatkan **Portal Breaker** — pickaxe khusus yang mampu menghancurkan segala jenis blok secara instan dan menjatuhkan itemnya (termasuk **End Portal Frame** agar kamu bisa merakit End Portal sendiri!).
-- **🏆 Milestone & Notifikasi Biome**
-  - Judul (*Title & Subtitle*) otomatis muncul setiap kali memasuki zona biome baru di Nether, serta notifikasi *Actionbar* setiap kelipatan **100 blok** di Overworld.
-- **🐉 The End Tetap Vanilla**
-  - Dimensi The End dibiarkan 100% vanilla agar pertarungan melawan Ender Dragon tetap autentik.
+  - Break an **Enchanting Table** along the line to obtain the **Portal Breaker** — a special pickaxe that instantly breaks any block and drops its item (including **End Portal Frames** so you can build your own End Portal!).
+- **🏆 Milestones & Biome Announcements**
+  - Automatic *Title & Subtitle* popups whenever you enter a new Nether biome zone, plus *Actionbar* milestone alerts every **100 blocks** in the Overworld.
+- **🐉 Vanilla The End**
+  - The End dimension remains 100% vanilla for an authentic Ender Dragon boss fight.
 
 ---
 
-## 🔥 Peta 5 Zona Biome Nether
+## 🔥 5 Nether Biome Zones Map
 
-Jalur Nether membentang dari `Z = 8` hingga `Z = 1013` dengan 5 zona biome berurutan yang memiliki palet blok solid & biome asli masing-masing:
+The Nether line runs from `Z = 8` to `Z = 1013` across 5 sequential biome zones, each with its own real biome and solid themed block palette:
 
-| Zona | Biome | Koordinat `Z` | Highlight |
+| Zone | Biome | `Z` Coordinates | Highlights |
 | :---: | :--- | :---: | :--- |
-| **1/5** | 🟥 **Crimson Forest** | `8 .. 207` | Spawn Netherrack + Nether Portal tetap, Piglin & kayu Crimson |
-| **2/5** | 🟦 **Warped Forest** | `208 .. 407` | Tempat terbaik untuk **Enderman** (farm Ender Pearl!) |
-| **3/5** | 🟫 **Soul Sand Valley** | `408 .. 607` | Soul Sand, Soul Soil, Bone Block, & Ancient Debris |
+| **1/5** | 🟥 **Crimson Forest** | `8 .. 207` | Spawn Netherrack + fixed Nether Portal, Piglins & Crimson wood |
+| **2/5** | 🟦 **Warped Forest** | `208 .. 407` | Best zone for **Endermen** (Ender Pearl farming!) |
+| **3/5** | 🟫 **Soul Sand Valley** | `408 .. 607` | Soul Sand, Soul Soil, Bone Blocks, & Ancient Debris |
 | **4/5** | ⬛ **Basalt Deltas** | `608 .. 807` | Blackstone, Gilded Blackstone, Basalt, & Ancient Debris |
 | **5/5** | 🟧 **Nether Wastes** | `808 .. 1007` | Quartz Ore, Nether Gold Ore, Glowstone, & Magma |
-| **🏁** | ⭐ **Akhir Jalur Nether** | `1010 & 1013` | **Netherite Block** (`Z = 1010`) & **Blaze Spawner** (`Z = 1013`) |
+| **🏁** | ⭐ **End of the Nether Line** | `1010 & 1013` | **Netherite Block** (`Z = 1010`) & **Blaze Spawner** (`Z = 1013`) |
 
 ---
 
-## ⛏️ Cara Mendapatkan & Menggunakan Portal Breaker
+## ⛏️ How to Get & Use the Portal Breaker
 
-1. **Cara Mendapatkan:** Temukan dan hancurkan **Enchanting Table** di jalur one-block. Kamu akan otomatis menerima **Portal Breaker** (`Diamond Pickaxe` khusus).
-2. **Klik Kiri (Mine Biasa):** Menghancurkan **semua blok biasa** (termasuk Obsidian, Ancient Debris, Ore, Kayu, Batu, dll.) secara **instan (1 hit)** tanpa mengurangi durability dan langsung menjatuhkan itemnya.
-3. **Klik Kanan (Arahkan ke Blok):** Menghancurkan **blok unbreakable & spesial** secara instan dan langsung menjatuhkan item aslinya:
-   - `End Portal Frame` *(kumpulkan 12 buah untuk membuat End Portal!)*
+1. **How to Obtain:** Find and break an **Enchanting Table** along the one-block line. You will automatically receive the **Portal Breaker** (a custom `Diamond Pickaxe`).
+2. **Left-Click (Normal Mining):** Instantly breaks **all regular blocks** (including Obsidian, Ancient Debris, Ores, Wood, Stone, etc.) in **1 hit** with zero durability loss and drops the item directly.
+3. **Right-Click (Aim at a Block):** Instantly breaks **unbreakable & special blocks** and drops their actual item:
+   - `End Portal Frame` *(collect 12 to assemble your own End Portal!)*
    - `Bedrock`, `Barrier`, `Reinforced Deepslate`
    - `Monster Spawner`, `Trial Spawner`, `Vault`
-   - `Command Block`, `Structure Block`, `Jigsaw`, `Budding Amethyst`, dan blok lainnya.
+   - `Command Block`, `Structure Block`, `Jigsaw`, `Budding Amethyst`, and more.
 
 ---
 
-## 📥 Cara Instalasi
+## 📥 Installation
 
-1. **Download** repository ini (klik tombol **Code → Download ZIP**, lalu ekstrak, atau clone via Git).
-2. Buka **Minecraft Java Edition 26.2**.
-3. Pilih **Singleplayer → Create New World**.
-4. Masuk ke tab **More → Data Packs**, lalu seret (*drag & drop*) folder **`Infinite_One_Block`** (atau file `.zip`-nya) ke layar Minecraft dan pindahkan ke kolom **Selected**.
-5. *(Opsional)* Di tab **World**, kamu juga dapat memilih World Type **`Grid Void`** (preset default `Normal` juga sudah otomatis terkonfigurasi ke dunia void Infinite One Block).
-6. Klik **Create New World** dan selamat bermain!
+1. **Download** this repository (click **Code → Download ZIP** and extract it, or clone via Git).
+2. Launch **Minecraft Java Edition 26.2**.
+3. Go to **Singleplayer → Create New World**.
+4. Open the **More → Data Packs** tab, then drag & drop the **`Infinite_One_Block`** folder (or `.zip` file) onto the Minecraft window and move it into the **Selected** column.
+5. *(Optional)* Under the **World** tab, you can also pick the **`Grid Void`** World Type (the default `Normal` preset is already pre-configured for the Infinite One Block void world).
+6. Click **Create New World** and enjoy!
 
 > [!TIP]
-> Jika kamu memperbarui file datapack di world yang sudah berjalan, cukup ketik `/reload` di dalam game.
+> If you update the datapack files in an existing world, simply run `/reload` in-game.
 
 ---
 
-## 🛠️ Struktur Singkat Datapack
+## 🛠️ Datapack Structure
 
 ```text
 Infinite_One_Block/
@@ -117,28 +120,28 @@ Infinite_One_Block/
 └── data/
     ├── gridblock/
     │   ├── advancement/
-    │   │   ├── enter_nether.json         # Deteksi masuk Nether -> link ke portal tetap
-    │   │   └── use_portal_breaker.json   # Deteksi klik kanan Portal Breaker
+    │   │   ├── enter_nether.json         # Detect Nether entry -> link to fixed portal
+    │   │   └── use_portal_breaker.json   # Detect Portal Breaker right-click
     │   ├── function/
-    │   │   ├── load.mcfunction           # Inisialisasi config, palette, & portal Nether
-    │   │   ├── tick.mcfunction           # Loop utama per tick
-    │   │   ├── scan.mcfunction           # Window generator & repair blok jalur
-    │   │   ├── place.mcfunction          # Penempatan blok deterministik per dimensi
-    │   │   ├── palette.mcfunction        # 700 blok solid walkable Overworld
-    │   │   ├── nether_palettes.mcfunction# 5 palet blok solid bertema biome Nether
-    │   │   ├── biome_tick.mcfunction     # Fillbiome 64x28x64 sekitar pemain
-    │   │   ├── milestone_*.mcfunction    # Notifikasi zona biome & milestone jarak
-    │   │   ├── nether_portal/            # Pembuatan & relokasi Nether Portal tetap
-    │   │   └── ultimate_pickaxe/         # Logika reward & raycast Portal Breaker
-    │   └── worldgen/world_preset/        # Konfigurasi dunia void Overworld & Nether
+    │   │   ├── load.mcfunction           # Initialize config, palettes, & Nether portal
+    │   │   ├── tick.mcfunction           # Main per-tick loop
+    │   │   ├── scan.mcfunction           # Window generator & line block repair
+    │   │   ├── place.mcfunction          # Deterministic block placement per dimension
+    │   │   ├── palette.mcfunction        # 700 solid walkable Overworld blocks
+    │   │   ├── nether_palettes.mcfunction# 5 themed solid Nether biome palettes
+    │   │   ├── biome_tick.mcfunction     # 64x28x64 fillbiome around the player
+    │   │   ├── milestone_*.mcfunction    # Biome zone & distance milestone alerts
+    │   │   ├── nether_portal/            # Fixed Nether Portal builder & relocator
+    │   │   └── ultimate_pickaxe/         # Portal Breaker reward & raycast logic
+    │   └── worldgen/world_preset/        # Void worldgen for Overworld & Nether
     └── minecraft/
-        ├── tags/function/                # Registrasi load & tick
-        └── worldgen/world_preset/        # Override preset normal ke Infinite One Block
+        ├── tags/function/                # Load & tick function registration
+        └── worldgen/world_preset/        # Override default preset to Infinite One Block
 ```
 
 ---
 
-## 🙌 Inspirasi & Credits
+## 🙌 Inspiration & Credits
 
-- Dibuat oleh **[Dims-N](https://github.com/Dims-N)**
-- Terinspirasi dari video **Minecraft, But It's Infinite One Blocks...** oleh **Wisp** & **Henwy**
+- Created by **[Dims-N](https://github.com/Dims-N)**
+- Inspired by **Minecraft, But It's Infinite One Blocks...** by **Wisp** & **Henwy**
