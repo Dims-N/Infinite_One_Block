@@ -66,6 +66,9 @@
   - Break an **Enchanting Table** along the line to obtain the **Portal Breaker** — a special pickaxe that instantly breaks any block and drops its item (including **End Portal Frames** so you can build your own End Portal!).
 - **🏆 Milestones & Biome Announcements**
   - Automatic *Title & Subtitle* popups whenever you enter a new Nether biome zone, plus *Actionbar* milestone alerts every **100 blocks** in the Overworld.
+- **🌐 Bilingual In-Game Support (English & Indonesian)**
+  - All in-game notifications (milestones, Nether zone titles, and Portal Breaker messages) support both **English** (default) and **Bahasa Indonesia** per player!
+  - Switch anytime in-game using `/function gridblock:lang` (or directly via `/function gridblock:lang/en` and `/function gridblock:lang/id`).
 - **🐉 Vanilla The End**
   - The End dimension remains 100% vanilla for an authentic Ender Dragon boss fight.
 

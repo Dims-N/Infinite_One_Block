@@ -66,6 +66,9 @@
   - Hancurkan **Enchanting Table** yang muncul di jalur untuk mendapatkan **Portal Breaker** — pickaxe khusus yang mampu menghancurkan segala jenis blok secara instan dan menjatuhkan itemnya (termasuk **End Portal Frame** agar kamu bisa merakit End Portal sendiri!).
 - **🏆 Milestone & Notifikasi Biome**
   - Judul (*Title & Subtitle*) otomatis muncul setiap kali memasuki zona biome baru di Nether, serta notifikasi *Actionbar* setiap kelipatan **100 blok** di Overworld.
+- **🌐 Dukungan Bahasa In-Game (English & Bahasa Indonesia)**
+  - Semua notifikasi di dalam game (milestone jarak, judul zona Nether, dan pesan Portal Breaker) mendukung **English** (default) dan **Bahasa Indonesia** per pemain!
+  - Ubah bahasa kapan saja di dalam game dengan `/function gridblock:lang` (atau langsung `/function gridblock:lang/en` dan `/function gridblock:lang/id`).
 - **🐉 The End Tetap Vanilla**
   - Dimensi The End dibiarkan 100% vanilla agar pertarungan melawan Ender Dragon tetap autentik.
 

@@ -1,0 +1,1 @@
+tellraw @s [{text:"[Infinite One Block] ",color:"gold",bold:true},{text:"Select Language / Pilih Bahasa: ",color:"white"},{text:"[English]",color:"green",bold:true,click_event:{action:"run_command",command:"/function gridblock:lang/en"}},{text:" "},{text:"[Bahasa Indonesia]",color:"aqua",bold:true,click_event:{action:"run_command",command:"/function gridblock:lang/id"}}]
