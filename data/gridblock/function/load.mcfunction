@@ -26,11 +26,13 @@ scoreboard players set #two gb 2
 # in the scoreboard so the layout stays fixed for the lifetime of the world
 execute unless score #salt gb matches -2147483648.. store result score #salt gb run random value 0..1000000 gridblock:salt
 
-# hash constants, chosen so no intermediate exceeds 2^31-1
-scoreboard players set #hm gb 46337
-scoreboard players set #hp gb 1000003
-scoreboard players set #hk1 gb 2039
-scoreboard players set #hk2 gb 1531
+# hash constants for non-linear 32-bit avalanche mixer (no periodicity/looping)
+scoreboard players set #hc1 gb 374761393
+scoreboard players set #hc2 gb 668265263
+scoreboard players set #hc3 gb 1103515245
+scoreboard players set #hc4 gb 1664525
+scoreboard players set #hshift gb 65536
+scoreboard players set #neg1 gb -1
 
 scoreboard players set #timer gb 0
 
